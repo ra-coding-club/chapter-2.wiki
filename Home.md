@@ -66,7 +66,7 @@ Use the internet to your advantage - no coder can memorize every rule in any pro
 
 * [Stack Overflow](https://stackoverflow.com/)
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
-* [W3 Schools](https://www.w3schools.com/)
+* [W3Schools](https://www.w3schools.com/)
 
 # Further Information
 
