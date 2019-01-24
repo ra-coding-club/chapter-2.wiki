@@ -68,6 +68,12 @@ Use the internet to your advantage - no coder can memorize every rule in any pro
 * [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
 * [W3Schools](https://www.w3schools.com/)
 
+This is known as the "Read-Search-Ask" method. If you are unable to achieve the right results with your code, you should first:
+
+1. Read the code that you wrote for any silly mistakes
+2. Search sites, such as Stack Overflow, using your favorite search engine for the solution
+3. Ask your peers or a forum like Stack Overflow for the answer
+
 # Further Information
 
 For more information on CSS, please visit [the CSS Course on TutorialsPoint](https://www.tutorialspoint.com/css/css_quick_guide.htm). [CSS Diner](https://flukeout.github.io/) is a free online game used to introduce basic and advanced CSS concepts in a fun way.
